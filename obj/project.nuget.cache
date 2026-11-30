@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "0gAOVx7GbBU=",
+  "success": true,
+  "projectFilePath": "C:\\EmployeeManagement\\EmployeeAPI\\EmployeeAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gauta\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\gauta\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
